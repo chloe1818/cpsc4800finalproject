@@ -1,6 +1,6 @@
 # yuagle: the code
 
-This is the python package behind our project. You take a photo of an asian art piece that's on view at the YUAG, and the app tells you what it is and shows the 5 most similar pieces that are *not* on view. The colab notebooks we actually ran are in `notebooks/` one level up (see `START_HERE.md` there). Yhey import straight from this folder.
+This is the python package behind our project. You take a photo of an asian art piece that's on view at the YUAG, and the app tells you what it is and shows the 5 most similar pieces that are *not* on view. The colab notebooks we actually ran are in `notebooks/` one level up (see the `README.md` there). Yhey import straight from this folder.
 
 ## How It Works
 
