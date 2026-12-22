@@ -1,0 +1,9 @@
+data/
+indexes/
+runs/
+results/
+yolo_*/
+real_photos/
+hf_cache/
+__pycache__/
+*.pt

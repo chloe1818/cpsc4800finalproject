@@ -1,0 +1,16 @@
+# Install PyTorch first with the CUDA build that matches the cluster (see hpc/setup_env.sh), then:
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+huggingface_hub>=0.23
+ultralytics>=8.3
+opencv-python-headless>=4.8
+numpy>=1.24
+pandas>=2.0
+tabulate>=0.9          # pandas .to_markdown()
+pillow>=10.0
+pyyaml>=6.0
+requests>=2.31
+tqdm>=4.66
+matplotlib>=3.7
+gradio>=4.30

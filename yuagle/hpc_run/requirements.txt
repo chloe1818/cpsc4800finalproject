@@ -1,0 +1,17 @@
+# Fallback only (used if the exact versions in requirements-lock.txt can't be installed).
+# Install PyTorch first (see hpc/install_packages.sh), then: pip install -r requirements.txt
+numpy>=2.0
+pandas>=2.2
+pillow>=10.0
+matplotlib>=3.8
+pyyaml>=6.0
+requests>=2.31
+tqdm>=4.66
+tabulate>=0.9                         # pandas .to_markdown()
+transformers>=4.45
+huggingface_hub>=0.25
+ultralytics>=8.3
+gradio>=5.0
+# contrib build: has HOGDescriptor in both OpenCV 4 and 5; headless: no display libraries needed.
+# ultralytics also pulls in opencv-python; install_packages.sh removes it so only ONE OpenCV build remains.
+opencv-contrib-python-headless>=4.8
